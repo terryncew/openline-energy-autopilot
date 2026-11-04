@@ -1,0 +1,22 @@
+{
+  "device": "SIMULATED charger only",
+  "tariff": "SYNTHETIC 50c high / 10c low",
+  "user_input_after_initial_setup": "NONE",
+  "target_soc": 50,
+  "final_soc": 50.0,
+  "charged_grid_kwh": 6.667,
+  "modeled_cost_if_charged_immediately_usd": 3.33,
+  "modeled_autopilot_cost_usd": 0.67,
+  "modeled_difference_usd": 2.67,
+  "commands": [
+    {
+      "at": "2026-11-04T19:00:00+00:00",
+      "action": "charger_on"
+    },
+    {
+      "at": "2026-11-04T20:45:00+00:00",
+      "action": "charger_off"
+    }
+  ],
+  "receipts_verified": true
+}

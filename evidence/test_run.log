@@ -1,0 +1,51 @@
+test_action_budget_blocks_new_on (test_autopilot.Integration.test_action_budget_blocks_new_on) ... ok
+test_ambiguous_command_does_not_retry_if_not_applied (test_autopilot.Integration.test_ambiguous_command_does_not_retry_if_not_applied) ... ok
+test_ambiguous_command_recovers_without_duplicate_actuation (test_autopilot.Integration.test_ambiguous_command_recovers_without_duplicate_actuation) ... ok
+test_autonomous_switching_and_replanning (test_autopilot.Integration.test_autonomous_switching_and_replanning) ... ok
+test_bad_sensor_no_action (test_autopilot.Integration.test_bad_sensor_no_action) ... ok
+test_bounded_actions (test_autopilot.Integration.test_bounded_actions) ... ok
+test_dry_run_no_commands (test_autopilot.Integration.test_dry_run_no_commands) ... ok
+test_final_freshness_check (test_autopilot.Integration.test_final_freshness_check) ... ok
+test_invalid_public_http_url_rejected (test_autopilot.Integration.test_invalid_public_http_url_rejected) ... ok
+test_manual_override_does_not_fight_owner (test_autopilot.Integration.test_manual_override_does_not_fight_owner) ... ok
+test_meter_rollback_fail_closed (test_autopilot.Integration.test_meter_rollback_fail_closed) ... ok
+test_missing_price_cannot_bypass_hard_cap (test_autopilot.Integration.test_missing_price_cannot_bypass_hard_cap) ... ok
+test_missing_price_feed_charges_now_without_hard_cap (test_autopilot.Integration.test_missing_price_feed_charges_now_without_hard_cap) ... ok
+test_missing_price_feed_obeys_hard_cap (test_autopilot.Integration.test_missing_price_feed_obeys_hard_cap) ... ok
+test_missing_price_feed_stops_at_target (test_autopilot.Integration.test_missing_price_feed_stops_at_target) ... ok
+test_no_power_means_no_verified_charge (test_autopilot.Integration.test_no_power_means_no_verified_charge) ... ok
+test_no_remote_calls_in_simulated_dry_run (test_autopilot.Integration.test_no_remote_calls_in_simulated_dry_run) ... ok
+test_optional_meter_failure_does_not_stop_charging (test_autopilot.Integration.test_optional_meter_failure_does_not_stop_charging) ... ok
+test_optional_power_sensor_failure_is_only_warning (test_autopilot.Integration.test_optional_power_sensor_failure_is_only_warning) ... ok
+test_owner_not_authorized (test_autopilot.Integration.test_owner_not_authorized) ... ok
+test_owner_policy_revocation_before_commit_refuses (test_autopilot.Integration.test_owner_policy_revocation_before_commit_refuses) ... ok
+test_pause (test_autopilot.Integration.test_pause) ... ok
+test_rate_gap_no_cost_claim (test_autopilot.Integration.test_rate_gap_no_cost_claim) ... ok
+test_receipt_chain (test_autopilot.Integration.test_receipt_chain) ... ok
+test_receipt_rotation_is_automatic_and_auditable (test_autopilot.Integration.test_receipt_rotation_is_automatic_and_auditable) ... ok
+test_tampered_receipt_chain_blocks (test_autopilot.Integration.test_tampered_receipt_chain_blocks) ... ok
+test_target_stop_overrides_minimum_dwell (test_autopilot.Integration.test_target_stop_overrides_minimum_dwell) ... ok
+test_tariff_changed_before_commit_refuses_stale_action (test_autopilot.Integration.test_tariff_changed_before_commit_refuses_stale_action) ... ok
+test_tariff_mutation_replans (test_autopilot.Integration.test_tariff_mutation_replans) ... ok
+test_absolute_deadline_unmet (test_autopilot.TestPlanning.test_absolute_deadline_unmet) ... ok
+test_charge_later (test_autopilot.TestPlanning.test_charge_later) ... ok
+test_cost_saving (test_autopilot.TestPlanning.test_cost_saving) ... ok
+test_dst_aware (test_autopilot.TestPlanning.test_dst_aware) ... ok
+test_hard_price_cap (test_autopilot.TestPlanning.test_hard_price_cap) ... ok
+test_invalid_tariff_and_nan (test_autopilot.TestPlanning.test_invalid_tariff_and_nan) ... ok
+test_no_coverage_no_fabricated_savings (test_autopilot.TestPlanning.test_no_coverage_no_fabricated_savings) ... ok
+test_ha_api_exact_switch_call (test_autopilot.Transport.test_ha_api_exact_switch_call) ... ok
+test_reject_token_in_url (test_autopilot.Transport.test_reject_token_in_url) ... ok
+test_cli_pause_resume_status_default_same_file (test_cli_setup.SetupTests.test_cli_pause_resume_status_default_same_file) ... ok
+test_discovery_prefers_plausible_charger (test_cli_setup.SetupTests.test_discovery_prefers_plausible_charger) ... ok
+test_adapts_when_cheapest_window_moves_after_initial_forecast (test_full_session.EndToEnd.test_adapts_when_cheapest_window_moves_after_initial_forecast) ... ok
+test_autonomous_overnight_saving_session (test_full_session.EndToEnd.test_autonomous_overnight_saving_session) ... ok
+test_flat_tariff_does_not_claim_savings_opportunity (test_full_session.EndToEnd.test_flat_tariff_does_not_claim_savings_opportunity) ... ok
+test_cheapest_eligible_slots_match_bruteforce_250_cases (test_properties.PropertyTests.test_cheapest_eligible_slots_match_bruteforce_250_cases) ... ok
+test_cost_plan_honors_aware_timestamps (test_properties.PropertyTests.test_cost_plan_honors_aware_timestamps) ... ok
+test_stale_deadline_is_not_success (test_properties.PropertyTests.test_stale_deadline_is_not_success) ... ok
+
+----------------------------------------------------------------------
+Ran 46 tests in 3.731s
+
+OK

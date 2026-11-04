@@ -1,0 +1,8 @@
+config.json
+ha-token.txt
+private/
+local/
+__pycache__/
+*.py[cod]
+.env
+*.local
