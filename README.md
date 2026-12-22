@@ -1,10 +1,18 @@
 # OpenLine Energy Autopilot 001 — EV charging that actually schedules itself
 
-**Experimental open-source release. Simulation-only by default. Not tested with physical charging equipment.**
+OpenLine Energy Autopilot schedules charging around owner-verified
+tariff windows, replans when prices, battery state or connectivity change,
+and records the proposed and observed actions locally. The frozen
+simulation charges to the owner's target, verifies the simulated
+charger's enable state and turns it off automatically. It illustrates
+a $2.67 modeled cost difference between charging windows.
 
-**Hardware activation is unvalidated on physical equipment.** It requires deliberate owner authorization (`run.py authorize` plus `--live`) and a verified charger-safe enable switch. Do not connect it to a real charger without a physical safety review and verified entity mapping.
-
-**Job:** For an existing, compatible Home Assistant EV charger, automatically postpone charging to less expensive owner-verified tariff windows, start it, verify the charger enable state, and stop when the owner's EV SOC target is reached. Replan after price, SOC, and connectivity changes. Never require a dashboard to remain open. Track estimated costs and retain local action receipts.
+**Experimental open-source release; simulation-only by default.** No
+physical charging equipment or measured household savings have been
+validated. Any future hardware activation requires deliberate owner
+authorization (`run.py authorize` plus `--live`), a verified charger-safe
+enable switch, a physical safety review and verified entity mapping.
+Do not connect the present software to a real charger without those checks.
 
 ## Try the actual control loop — no account, no API, no hardware
 
